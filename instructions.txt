@@ -8,3 +8,5 @@ SNOWFLAKE_WAREHOUSE=
 SNOWFLAKE_ROLE=
 SNOWFLAKE_PRIVATE_KEY=
 # create a .env #file #with these informations
+these are credentials
+
